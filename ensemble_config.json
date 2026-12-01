@@ -1,0 +1,12 @@
+{
+  "efficientnet_weight": 0.7000000000000001,
+  "mobilenet_weight": 0.29999999999999993,
+  "image_size": 224,
+  "class_names": [
+    "No DR",
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Proliferative DR"
+  ]
+}
