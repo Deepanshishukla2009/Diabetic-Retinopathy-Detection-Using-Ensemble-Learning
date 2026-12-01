@@ -121,6 +121,28 @@ agreement while penalizing larger severity-grade errors.
 - Higher-resolution retinal image processing
 - External validation using the EyePACS dataset
 - Improved minority-class classification
+## Experimental Visualizations
+
+### Dataset Class Distribution
+![Class Distribution](results/class_distribution.png)
+
+### Sample Retinal Images
+![Sample Images](results/sample_images.png)
+
+### Model Performance Comparison
+![Performance Comparison](results/performance_comparison.png)
+
+### Confusion Matrices
+![Confusion Matrix](results/confusion_matrix.png)
+
+### Severity-Distance Error Analysis
+![Severity Distance](results/severity_distance.png)
+
+### Training Accuracy and Loss
+![Training Curves](results/training_curves.png)
+
+### Final Prediction
+![Sample Prediction](results/sample_prediction.png)
 
 ## Conclusion
 
